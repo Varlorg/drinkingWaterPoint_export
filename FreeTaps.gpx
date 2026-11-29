@@ -155627,4 +155627,92 @@
     <src>00d10fdb07fa4230</src>
     <cmt>FOUNTAIN</cmt>
   </wpt>
+  <wpt lat="51.8437554769991" lon="5.85809615959806">
+    <src>01e7f99ffebd5de0</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="51.8477157838919" lon="5.8613731147326">
+    <src>01e7f99ffebd5de0</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="48.5565562235446" lon="3.30449370430074">
+    <src>2E55172006D349E3A50F6A9BC22DA47E</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="46.6709593301397" lon="-1.88241154757065">
+    <src>bf5755420dd133c0</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="43.6798991714458" lon="7.2308812207466">
+    <src>0159EE681CC64B0794C270CEA3839BE1</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="40.756039925583" lon="-73.9703588664499">
+    <src>AB83986A0B544C8FB57479A04749DF6D</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="47.5415020681025" lon="5.01726968783828">
+    <src>ce5ff2f1e5de376e</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="47.407099639627" lon="4.94525483181928">
+    <src>ce5ff2f1e5de376e</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="47.3638857462702" lon="4.85687537622141">
+    <src>ce5ff2f1e5de376e</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="47.3057734423869" lon="4.70549415292749">
+    <src>ce5ff2f1e5de376e</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="30.5324411694546" lon="-9.69122488164578">
+    <src>total energie</src>
+    <cmt>PRIVATE</cmt>
+  </wpt>
+  <wpt lat="44.5582400804987" lon="6.43109508357702">
+    <src>18D3B1CB95D74F7E99D6A07F7B132963</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="39.0202759009393" lon="-0.174632699999961">
+    <src>0714f39f4243e5b6</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="41.5603243202292" lon="-85.7976764">
+    <src>d3c55543a775bc59</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="45.9391104871462" lon="5.59466680168293">
+    <src>b5d78471d2a7cbaf</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="46.7960995135985" lon="7.12408082708544">
+    <src>F6364DB81D2F449F8E40A52540195C47</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="46.7960864862243" lon="7.12433335211608">
+    <src>F6364DB81D2F449F8E40A52540195C47</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="46.7958328216457" lon="7.12450446323214">
+    <src>F6364DB81D2F449F8E40A52540195C47</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="37.6876893587422" lon="-7.83305900000005">
+    <src>1aa7d33b5bd327e3</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="44.4811687166865" lon="6.48389035215746">
+    <src>Lac du Lauzerot</src>
+    <cmt>PRIVATE</cmt>
+  </wpt>
+  <wpt lat="44.4908148363889" lon="6.47893922670835">
+    <src>80ef7458430e2f94</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
+  <wpt lat="45.9366429611922" lon="5.46921321002981">
+    <src>b5d78471d2a7cbaf</src>
+    <cmt>FOUNTAIN</cmt>
+  </wpt>
 </gpx>
