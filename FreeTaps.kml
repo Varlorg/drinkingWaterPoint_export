@@ -272796,4 +272796,95 @@ a540b4b9fe1428a8</description>
     <description>FOUNTAIN
 6fa978f2252edd5e</description>
   </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>7.27980121494375,43.9552142053859</coordinates>
+    </Point>
+    <description>FOUNTAIN
+0fb46b5e37286540</description>
+  </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>5.81573987318416,45.3419666216267</coordinates>
+    </Point>
+    <description>FOUNTAIN
+725f489346d1babf</description>
+  </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>3.36870649171283,43.6743335873984</coordinates>
+    </Point>
+    <description>FOUNTAIN
+6ca7a58a526c123e</description>
+  </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>2.59320980000007,6.50427830108224</coordinates>
+    </Point>
+    <description>FOUNTAIN
+d95d5d05d05583a5</description>
+  </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>7.68102759999999,48.8378451008568</coordinates>
+    </Point>
+    <description>FOUNTAIN
+ed698da576525c1b</description>
+  </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>2.21802466027361,48.5137345005583</coordinates>
+    </Point>
+    <description>FOUNTAIN
+7eca03fadac4e406</description>
+  </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>55.4245364154632,-21.0766495477358</coordinates>
+    </Point>
+    <description>FOUNTAIN
+fced536fd08715ea</description>
+  </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>-3.70275930000003,48.0263553001487</coordinates>
+    </Point>
+    <description>FOUNTAIN
+edf84febd95f8f7c</description>
+  </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>4.76773709999998,52.30860800017</coordinates>
+    </Point>
+    <description>FOUNTAIN
+8434f1fa4e222d7d</description>
+  </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>6.28692766811696,46.7847323042799</coordinates>
+    </Point>
+    <description>FOUNTAIN
+d2d176fd57c94c64</description>
+  </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>6.96270601641777,43.5718291140122</coordinates>
+    </Point>
+    <description>FOUNTAIN
+7985c3b4d21abc6b</description>
+  </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>2.58019345073285,44.3431731750744</coordinates>
+    </Point>
+    <description>FOUNTAIN
+1d93337d7229006b</description>
+  </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>2.1503814050277,44.0537283728841</coordinates>
+    </Point>
+    <description>FOUNTAIN
+22924af429d5dcb9</description>
+  </Placemark>
 </kml>
