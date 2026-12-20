@@ -7151,4 +7151,12 @@
     <description>https://eaupotable.info/fr/1095-bebedouro-publico</description>
     <address>Portas de Alconchel, &#201;vora</address>
   </Placemark>
+  <Placemark>
+    <Point>
+      <coordinates>-8.480833,54.349444</coordinates>
+    </Point>
+    <name>Keelty fountain</name>
+    <description>https://eaupotable.info/fr/1097-keelty-fountain</description>
+    <address>https://maps.app.goo.gl/ZXzTTfmZJmZKcfbTA?g_st=ic</address>
+  </Placemark>
 </kml>

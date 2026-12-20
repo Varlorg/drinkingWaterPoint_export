@@ -4469,4 +4469,9 @@
     <name>Bebedouro P&#250;blico</name>
     <desc>Portas de Alconchel, &#201;vora</desc>
   </wpt>
+  <wpt lat="54.349444" lon="-8.480833">
+    <src>https://eaupotable.info/fr/1097-keelty-fountain</src>
+    <name>Keelty fountain</name>
+    <desc>https://maps.app.goo.gl/ZXzTTfmZJmZKcfbTA?g_st=ic</desc>
+  </wpt>
 </gpx>
